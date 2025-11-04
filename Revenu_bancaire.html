@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Alerte Scam / Phishing</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff3f3;
+            color: #800000;
+            text-align: center;
+            padding: 50px;
+        }
+        .alert-box {
+            border: 3px solid #800000;
+            background-color: #ffcccc;
+            padding: 30px;
+            border-radius: 10px;
+            max-width: 500px;
+            margin: auto;
+        }
+        button {
+            padding: 10px 20px;
+            margin-top: 20px;
+            font-size: 16px;
+            background-color: #800000;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #a00000;
+        }
+    </style>
+</head>
+<body>
+    <div class="alert-box">
+        <h1>⚠ Attention : Alerte Arnaque / Phishing ⚠</h1>
+        <p>Vous êtes victime d'une arnaque, vérifer tout de suite le lien sur lequel vous venez de cliquer !</p>
+        <p>Changer IMMEDIATEMENT vos mots de passes pour éviter tout type de tentative de phishing !</p>
+        <button onclick="showTip()">Conseil de sécurité</button>
+    </div>
+
+    <script>
+        function showTip() {
+            alert("Toujours vérifier l'URL du site et ne jamais partager vos mots de passe ! Dans le cas contraire contacter le numéro ci-contre : +32 492/86.47.77");
+        }
+    </script>
+</body>
+</html>
